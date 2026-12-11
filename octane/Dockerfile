@@ -1,6 +1,6 @@
 # alpine:3.20 ships php83-8.3.15, which predates the PHP2Shell fix
 # (8.3.36). 3.23 and 3.24 carry php83-8.3.36-r0 / php84-8.4.27-r0.
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source=https://github.com/sentratek-id/alpine-php
 
